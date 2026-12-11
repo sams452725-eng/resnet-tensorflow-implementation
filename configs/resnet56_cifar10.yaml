@@ -1,0 +1,8 @@
+# 논문 Sec 4.2 CIFAR 설정 참고 (train.py 인자와 대응)
+model: resnet56
+dataset: cifar10
+epochs: 180
+batch_size: 128
+optimizer: sgd
+lr: 0.1          # momentum 0.9, weight decay 1e-4 (L2 regularizer)
+mixed_precision: true

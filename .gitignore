@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+runs/
+exported/
+*.keras
+*.tflite
+*.png
+.pytest_cache/
+.ruff_cache/
